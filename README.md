@@ -4,7 +4,7 @@
 
 ## About Me
 - Who: Shafiq Affandi
-- CV: i'll link it later lmao
+- CV: [yrmsa.cloud](https://yrmsa.cloud)
 
 ### Tech
 `JavaScript`, `TypeScript`, `Python`, `C#`, `SQL`, `Go`, `Java`
